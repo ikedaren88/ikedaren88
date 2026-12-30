@@ -4,4 +4,5 @@
 
 this is only made for pony town purposes, all about me is held in my [strawpage](https://inmyputer.straw.page) please give it a check!
 
-im mostly seen near bakery or at spawn ^_^ always free for c+h and ints! although sometimes i may reply late..
+im mostly seen near bakery or at spawn ^_^ always free for c+h and ints! if im afk just whisper
+although dont interact with me when im with friends!!!
